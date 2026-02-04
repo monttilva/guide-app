@@ -1,0 +1,140 @@
+[
+  {
+    "id": "old-san-juan",
+    "name": "Historic Old San Juan",
+    "city": "San Juan, Puerto Rico",
+    "description": "Explore 500 years of history through cobblestone streets, colonial fortresses, and vibrant plazas.",
+    "duration": "2 hours",
+    "distance": "2.5 km",
+    "stops": [
+      {
+        "id": "plaza-colon",
+        "name": "Plaza Colón",
+        "location": { "lat": 18.4655, "lng": -66.1057 },
+        "address": "Plaza Colón, Old San Juan",
+        "standingSpot": "Stand facing the statue of Christopher Columbus in the center of the plaza",
+        "promptHints": [
+          "Christopher Columbus statue erected 1893",
+          "Gateway to Old San Juan",
+          "Tapia Theater nearby - oldest theater in Caribbean",
+          "Views of San Juan Bay"
+        ]
+      },
+      {
+        "id": "fortaleza-street",
+        "name": "La Fortaleza Street",
+        "location": { "lat": 18.4649, "lng": -66.1112 },
+        "address": "Calle Fortaleza, Old San Juan",
+        "standingSpot": "Stand at the intersection of Fortaleza and Cristo streets, looking west toward La Fortaleza",
+        "promptHints": [
+          "La Fortaleza - oldest governor's mansion in the Americas, built 1533",
+          "UNESCO World Heritage Site",
+          "Cobblestone streets made from iron furnace slag",
+          "Colorful colonial architecture"
+        ]
+      },
+      {
+        "id": "san-juan-cathedral",
+        "name": "San Juan Bautista Cathedral",
+        "location": { "lat": 18.4657, "lng": -66.1119 },
+        "address": "151 Calle del Cristo, Old San Juan",
+        "standingSpot": "Stand at the base of the cathedral steps, facing the main entrance",
+        "promptHints": [
+          "Second oldest cathedral in the Americas, original structure 1521",
+          "Contains remains of Ponce de León",
+          "Gothic and neoclassical architecture",
+          "Survived earthquakes and hurricanes"
+        ]
+      },
+      {
+        "id": "capilla-cristo",
+        "name": "Capilla del Cristo",
+        "location": { "lat": 18.4638, "lng": -66.1172 },
+        "address": "Calle del Cristo, Old San Juan",
+        "standingSpot": "Stand at the iron gates of the chapel, looking at the small chapel and the city walls beyond",
+        "promptHints": [
+          "Built in 1753 after a miraculous event",
+          "Legend of a horse race that ended at the cliff",
+          "One of the most photographed spots in Puerto Rico",
+          "Views of San Juan Bay and La Fortaleza"
+        ]
+      },
+      {
+        "id": "el-morro",
+        "name": "Castillo San Felipe del Morro",
+        "location": { "lat": 18.4706, "lng": -66.1239 },
+        "address": "501 Calle Norzagaray, Old San Juan",
+        "standingSpot": "Stand on the main esplanade facing the fortress entrance, with the Atlantic Ocean behind you",
+        "promptHints": [
+          "Construction began 1539, completed 1790",
+          "Six levels of fortification rising 140 feet",
+          "Defended against Sir Francis Drake, Dutch fleet",
+          "UNESCO World Heritage Site since 1983",
+          "Iconic garitas (sentry boxes) of Puerto Rico"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcelona-gothic",
+    "name": "Barcelona Gothic Quarter",
+    "city": "Barcelona, Spain",
+    "description": "Journey through medieval Barcelona, from Roman ruins to Gothic cathedrals and hidden plazas.",
+    "duration": "1.5 hours",
+    "distance": "1.8 km",
+    "stops": [
+      {
+        "id": "placa-nova",
+        "name": "Plaça Nova",
+        "location": { "lat": 41.3841, "lng": 2.1762 },
+        "address": "Plaça Nova, Barcelona",
+        "standingSpot": "Stand facing the Cathedral with the Roman towers to your left",
+        "promptHints": [
+          "Roman aqueduct towers from 1st century BC",
+          "Picasso frieze on the College of Architects building",
+          "Original entrance to Roman Barcino",
+          "Weekly antique market on Thursdays"
+        ]
+      },
+      {
+        "id": "cathedral",
+        "name": "Barcelona Cathedral",
+        "location": { "lat": 41.3840, "lng": 2.1761 },
+        "address": "Pla de la Seu, Barcelona",
+        "standingSpot": "Stand in front of the main Gothic facade",
+        "promptHints": [
+          "Construction 1298-1450, facade completed 1913",
+          "Dedicated to Saint Eulalia, patron of Barcelona",
+          "Cloister with 13 white geese representing Saint Eulalia's age",
+          "Gothic architecture with neo-Gothic facade"
+        ]
+      },
+      {
+        "id": "placa-rei",
+        "name": "Plaça del Rei",
+        "location": { "lat": 41.3842, "lng": 2.1780 },
+        "address": "Plaça del Rei, Barcelona",
+        "standingSpot": "Stand in the center of the plaza facing the Saló del Tinell",
+        "promptHints": [
+          "Medieval royal palace complex",
+          "Where Columbus was received by Ferdinand and Isabella in 1493",
+          "Roman ruins beneath the plaza",
+          "Watchman's Tower and Chapel of Santa Àgata"
+        ]
+      },
+      {
+        "id": "placa-sant-jaume",
+        "name": "Plaça Sant Jaume",
+        "location": { "lat": 41.3827, "lng": 2.1770 },
+        "address": "Plaça Sant Jaume, Barcelona",
+        "standingSpot": "Stand in the center, between the Generalitat and City Hall",
+        "promptHints": [
+          "Political heart of Barcelona for 2000 years",
+          "Site of Roman forum",
+          "Palau de la Generalitat (Catalan government) and Ajuntament (City Hall)",
+          "Traditional sardana dancing on Sundays"
+        ]
+      }
+    ]
+  }
+]
